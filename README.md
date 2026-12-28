@@ -1,10 +1,10 @@
 # Arya Shah
 
-**Builder and operator.** I turn messy workflows into AI tools people use.
+Student of the world. 2027 B.Tech CE grad at NMIMS Mumbai. I turn messy ideas into working AI tools.
 
 Mumbai, India · [aryashah.pages.dev](https://aryashah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/arya-shah-0a553822b/) · [Email](mailto:hello.arya.m.shah@gmail.com)
 
-Finishing Computer Engineering at NMIMS Mumbai in June 2027. Available immediately for full time roles or pre graduation work. Open to India, remote, or relocation with sponsorship.
+Available immediately for full time roles or pre graduation work. Open to India, remote, or relocation with sponsorship.
 
 ## Selected work
 
