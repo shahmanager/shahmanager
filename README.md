@@ -1,6 +1,6 @@
 # Arya Shah
 
-Computer Engineer, NMIMS 2027
+Computer Engineer, NMIMS 2027. Curious by instinct, builder by choice.
 
 Mumbai, India · [aryashah.pages.dev](https://aryashah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/arya-shah-0a553822b/) · [Email](mailto:hello.arya.m.shah@gmail.com)
 
