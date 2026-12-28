@@ -1,6 +1,6 @@
 # Arya Shah
 
-Computer Engineer, NMIMS 2027. I turn messy workflows into AI tools. CardDesk: 500+ leads at two live exhibitions.
+Computer Engineer, NMIMS 2027
 
 Mumbai, India · [aryashah.pages.dev](https://aryashah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/arya-shah-0a553822b/) · [Email](mailto:hello.arya.m.shah@gmail.com)
 
