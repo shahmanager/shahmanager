@@ -20,6 +20,12 @@ Natural language to safe read only SQL with no LLM in the loop. Typed compiler p
 **Proof:** 100% decision and execution accuracy on 18 held out questions. p95 4.7 ms. 13/13 on a real 9,994 transaction dataset. 34 tests.  
 [Code](https://github.com/shahmanager/queryscope) · [Writeup](https://aryashah.pages.dev/#queryscope)
 
+### QueryGate
+Policy checked read only SQL tools for AI agents over MCP. Deterministic AST guardrails, a JSONL audit trail, and an adversarial eval suite.
+
+**Proof:** 76 of 76 eval cases classified correctly, with zero false allows and zero false denies. 61 tests.  
+[Code](https://github.com/shahmanager/querygate)
+
 ### Shubh
 Grounded voice support for equipment teams. Safety checks run before the model. Side effects need recorded approval. Technical answers need a cited manual passage.
 
@@ -31,6 +37,12 @@ Shared ward and discharge board for a 74 bed virus treatment centre. Nurses, doc
 
 **Proof:** Server side RBAC, append only audit log, and 152 domain tests. Built as a product assessment prototype with synthetic data.  
 [Code](https://github.com/shahmanager/wardround)
+
+### OntoCI
+CI linter for enterprise ontologies across Apache Ossie, NVIDIA Auto-Ontology, and Unity Ontology exports. Catches broken references, conflicting metrics, and lossy OWL constructs.
+
+**Proof:** 33 tests. Ran on three real upstream fixtures and reported 2 errors and 20 warnings.  
+[Code](https://github.com/shahmanager/onto-ci)
 
 ### Frontier
 Build discipline for AI coding agents. Correct context, SHA bound proof, and parallel safe leases.
@@ -47,7 +59,9 @@ Customer support assistant across eight financial products. Built on Rasa 3.6 du
 ## Also built
 
 - **Promo lift memo:** synthetic retail dataset, 45.99% unit lift, $1,481.20 net contribution, RUN PILOT recommendation. [Writeup](https://aryashah.pages.dev/#cpg)
-- **GTM engine:** local outbound pipeline over 30 accounts, 10 drafts, 20 templates, zero network writes. [Writeup](https://aryashah.pages.dev/#gtm)
+- **GTM Pipeline Kit:** local first pipeline with 10 sourced target accounts, scored outreach kits, stage log, and funnel metrics. No sending. [Code](https://github.com/shahmanager/gtm-pipeline-kit)
+- **Founder's Office Radar:** public job board CLI. 184 open roles across 12 companies turned into deterministic, sourced briefs. [Code](https://github.com/shahmanager/founder-office-radar)
+- **Strategy memos:** two sourced memos on Indian AI support agents and voice AI pricing and GTM. [Code](https://github.com/shahmanager/strategy-memos)
 - **BOP Office OS:** ERPNext and Tally operations for Bright Office Products. Orders, dispatch, billing, reporting, and agent workflows. Private client repo.
 - **TIJ printer:** six layer Rev B penboard, firmware, and validation research. Private repo.
 - **FusionRestore:** photo restoration pipeline with 18% perceptual quality gain. [Code](https://github.com/shahmanager/FusionRestore)
