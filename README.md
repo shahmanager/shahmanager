@@ -12,7 +12,7 @@ Available immediately for full time roles or pre graduation work. Open to India,
 Offline first lead capture and booth CRM for live exhibitions. Staff photograph a card, record a 10 second voice note, and move to the next visitor. Managers get a clean follow up list the same evening.
 
 **Proof:** 500+ leads captured across two live exhibitions. Live since August 2026. 35 test files.  
-[Code](https://github.com/shahmanager/exhibition-card-crm) · [Writeup](https://aryashah.pages.dev/#carddesk)
+[Writeup](https://aryashah.pages.dev/#carddesk) · Private repo, walkthrough on request
 
 ### QueryScope
 Natural language to safe read only SQL with no LLM in the loop. Typed compiler plus local retrieval. Zero API cost.
@@ -24,7 +24,7 @@ Natural language to safe read only SQL with no LLM in the loop. Typed compiler p
 Grounded voice support for equipment teams. Safety checks run before the model. Side effects need recorded approval. Technical answers need a cited manual passage.
 
 **Proof:** 3/3 deterministic evals and 33/33 voice core tests pass. Browser demo only. Live phone latency and cost still unmeasured.  
-[Code](https://github.com/shahmanager/voice-on-call-ai-agent) · [Writeup](https://aryashah.pages.dev/#shubh)
+[Writeup](https://aryashah.pages.dev/#shubh) · Private repo, walkthrough on request
 
 ### WardRound
 Shared ward and discharge board for a 74 bed virus treatment centre. Nurses, doctors, and admin work from one state.
@@ -32,25 +32,26 @@ Shared ward and discharge board for a 74 bed virus treatment centre. Nurses, doc
 **Proof:** Server side RBAC, append only audit log, and 152 domain tests. Built as a product assessment prototype with synthetic data.  
 [Code](https://github.com/shahmanager/wardround)
 
-### BOP Office OS
-ERPNext and Tally operations for Bright Office Products. Orders, dispatch, billing, reporting, and agent workflows.
-
-**Proof:** Real client operations repo. Tally bridge, GST billing checks, and agent handoffs shipped through merged pull requests.  
-[Code](https://github.com/shahmanager/bop-office-os)
-
 ### Frontier
 Build discipline for AI coding agents. Correct context, SHA bound proof, and parallel safe leases.
 
 **Proof:** One stdlib Python file. 24 check selftest.  
 [Code](https://github.com/shahmanager/frontier)
 
+### Billmart FinTech support assistant
+Customer support assistant across eight financial products. Built on Rasa 3.6 during an AI internship at Billmart FinTech.
+
+**Proof:** 25+ intent taxonomy, 87% measured intent accuracy, about 80% of routine queries automated.  
+[Code](https://github.com/shahmanager/billmart_chatbot)
+
 ## Also built
 
 - **Promo lift memo:** synthetic retail dataset, 45.99% unit lift, $1,481.20 net contribution, RUN PILOT recommendation. [Writeup](https://aryashah.pages.dev/#cpg)
 - **GTM engine:** local outbound pipeline over 30 accounts, 10 drafts, 20 templates, zero network writes. [Writeup](https://aryashah.pages.dev/#gtm)
-- **Billmart FinTech support assistant:** Rasa 3.6 assistant across eight financial products, 87% measured intent accuracy, about 80% of routine queries automated. [Code](https://github.com/shahmanager/billmart_chatbot)
-- **TIJ printer:** six layer Rev B penboard, firmware, and validation research. [Code](https://github.com/shahmanager/TIJ-printer)
+- **BOP Office OS:** ERPNext and Tally operations for Bright Office Products. Orders, dispatch, billing, reporting, and agent workflows. Private client repo.
+- **TIJ printer:** six layer Rev B penboard, firmware, and validation research. Private repo.
 - **FusionRestore:** photo restoration pipeline with 18% perceptual quality gain. [Code](https://github.com/shahmanager/FusionRestore)
+- **Jarvis Meets Friday:** persistent two agent office with cloud execution, owner reviewed evidence, memory, and messaging. [Code](https://github.com/shahmanager/jarvis-meets-friday)
 
 ## Open source
 
