@@ -1,6 +1,6 @@
 # Arya Shah
 
-Student of the world. 2027 B.Tech CE grad at NMIMS Mumbai. I turn messy ideas into working AI tools.
+Computer Engineer, NMIMS 2027. I turn messy workflows into AI tools. CardDesk: 500+ leads at two live exhibitions.
 
 Mumbai, India · [aryashah.pages.dev](https://aryashah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/arya-shah-0a553822b/) · [Email](mailto:hello.arya.m.shah@gmail.com)
 
