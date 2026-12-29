@@ -39,9 +39,9 @@ Shared ward and discharge board for a 74 bed virus treatment centre. Nurses, doc
 [Code](https://github.com/shahmanager/wardround)
 
 ### OntoCI
-CI linter for enterprise ontologies across Apache Ossie, NVIDIA Auto-Ontology, and Unity Ontology exports. Catches broken references, conflicting metrics, and lossy OWL constructs.
+Creates, checks, and applies enterprise ontologies across Apache Ossie, NVIDIA Auto-Ontology, and Unity Ontology exports. Deterministic linter, ontology-grounded SQL workbench, eval harness, and a stdio MCP server that exposes ontology terms to agents.
 
-**Proof:** 33 tests. Ran on three real upstream fixtures and reported 2 errors and 20 warnings.  
+**Proof:** 61 tests. Curated Ossie ontology lints with 0 errors and 0 warnings. 30/30 on a 30 question eval with ontology grounding, 4/30 with a schema only ablation. Ran linter on three real upstream fixtures and reported 2 errors and 20 warnings.  
 [Code](https://github.com/shahmanager/onto-ci)
 
 ### Frontier
