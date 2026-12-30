@@ -39,9 +39,9 @@ Shared ward and discharge board for a 74 bed virus treatment centre. Nurses, doc
 [Code](https://github.com/shahmanager/wardround)
 
 ### OntoCI
-Creates, checks, and applies enterprise ontologies across Apache Ossie, NVIDIA Auto-Ontology, and Unity Ontology exports. Deterministic linter, ontology-grounded SQL workbench, eval harness, and a stdio MCP server that exposes ontology terms to agents.
+Ontology toolkit for enterprise metadata, plus a Startup Capital Workbench on a real 5,006 round Indian startup funding sample. Curated Ossie ontology and deterministic query engine, three-arm LLM SQL eval with MCP server, and a live SQL-backed consulting memo with a local web UI.
 
-**Proof:** 61 tests. Curated Ossie ontology lints with 0 errors and 0 warnings. 30/30 on a 30 question eval with ontology grounding, 4/30 with a schema only ablation. Ran linter on three real upstream fixtures and reported 2 errors and 20 warnings.  
+**Proof:** 90 tests. Ontology lints clean. 30/30 deterministic eval on the real dataset against 6/30 schema only. LLM eval on 30 questions: 21/30 schema only, 24/30 with docs, 27/30 ontology grounded. Wrong verified status filters fell from 15 to 5 to 0. Ran linter on three real upstream fixtures and reported 2 errors and 20 warnings.  
 [Code](https://github.com/shahmanager/onto-ci)
 
 ### Frontier
