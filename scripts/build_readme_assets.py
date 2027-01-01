@@ -40,7 +40,7 @@ TRACK = "#1b2620"
 WEEK_ZERO = "#18221c"
 
 GRAPHQL_URL = "https://api.github.com/graphql"
-GRAPHQL_QUERY = """query($login: String!){ user(login:$login){ followers { totalCount } repositories(privacy: PUBLIC, isFork: false, first: 100) { totalCount nodes { stargazerCount } } contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }"""
+GRAPHQL_QUERY = """query($login: String!){ user(login:$login){ followers { totalCount } repositories(privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER, first: 100) { totalCount nodes { stargazerCount } } contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }"""
 
 # Exact 12 x 12 portrait matrix reused from portfolio/index.html.
 # Tuples are x, y, width, height, fill and keep original paint order.

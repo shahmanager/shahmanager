@@ -151,12 +151,11 @@ class FetchSafetyTests(unittest.TestCase):
                 "user": {
                     "followers": {"totalCount": 2},
                     "repositories": {
-                        "totalCount": 21,
-                        "nodes": [
-                            {"stargazerCount": 1},
-                            {"stargazerCount": 1},
-                            {"stargazerCount": 0},
-                        ],
+                        # ownerAffiliations: OWNER payload: 19 owned non-fork
+                        # repositories, with a single star across them.
+                        "totalCount": 19,
+                        "nodes": [{"stargazerCount": 1}]
+                        + [{"stargazerCount": 0} for _ in range(18)],
                     },
                     "contributionsCollection": {
                         "contributionCalendar": {
@@ -188,8 +187,19 @@ class FetchSafetyTests(unittest.TestCase):
 
         with mock.patch.object(
             gen.urllib.request, "urlopen", return_value=FakeResponse()
-        ):
+        ) as urlopen_mock:
             snapshot = gen.fetch_snapshot("shahmanager", "secret-token")
+
+        request = urlopen_mock.call_args[0][0]
+        request_body = json.loads(request.data.decode("utf-8"))
+        sent_query = request_body["query"]
+        self.assertIn("ownerAffiliations: OWNER", sent_query)
+        self.assertIn("isFork: false", sent_query)
+        self.assertIn("privacy: PUBLIC", sent_query)
+        self.assertEqual(
+            request.get_header("Authorization"), "Bearer secret-token"
+        )
+
         self.assertEqual(snapshot["login"], "shahmanager")
         self.assertEqual(snapshot["contributions"], 4)
         self.assertEqual(
@@ -202,8 +212,8 @@ class FetchSafetyTests(unittest.TestCase):
         )
         self.assertEqual(snapshot["longest_streak"], 2)
         self.assertEqual(snapshot["current_streak"], 2)
-        self.assertEqual(snapshot["source_repos"], 21)
-        self.assertEqual(snapshot["stars"], 2)
+        self.assertEqual(snapshot["source_repos"], 19)
+        self.assertEqual(snapshot["stars"], 1)
         self.assertEqual(snapshot["followers"], 2)
         self.assertTrue(snapshot["generated_at"].endswith("Z"))
 
