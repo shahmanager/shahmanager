@@ -313,5 +313,14 @@ class ReadmeTests(unittest.TestCase):
             self.assertIn(heading, self.readme)
 
 
+class WorkflowTests(unittest.TestCase):
+    def test_workflow_refreshes_assets_weekly_with_write_permission(self):
+        path = gen.ROOT / ".github" / "workflows" / "readme-assets.yml"
+        self.assertTrue(path.is_file())
+        text = path.read_text(encoding="utf-8")
+        for needle in ("schedule:", "workflow_dispatch:", "contents: write", "build_readme_assets.py --fetch", "secrets.GITHUB_TOKEN", "unittest", "git push"):
+            self.assertIn(needle, text)
+
+
 if __name__ == "__main__":
     unittest.main()
