@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="radar-card-title radar-card-desc" data-link="github.com/shahmanager/founder-office-radar">
+<title id="radar-card-title">Founder's Office Radar</title>
+<desc id="radar-card-desc">GTM + RESEARCH. Founder's Office Radar. Public job board CLI that turns open roles into sourced briefs. 2026-12-28 snapshot: Composio 12/18 GTM, Atlys 13/26 GTM, Prodigal 0 GTM with 4/9 support or ops. SNAPSHOT 2026-12-28.</desc>
+<style>
+.radar-tag{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.radar-foot{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.radar-title{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:19px;font-weight:700;fill:#f4f1ea}
+.radar-desc{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:12.5px;fill:#a8b4c0}
+.radar-proof{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;fill:#f4f1ea}
+.radar-vlabel{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.radar-vval{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.radar-micro{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.radar-node{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.radar-hot{fill:#cee562}
+.radar-soft{fill:#a8b4c0}
+
+.radar-track{fill:#1b2620}
+.radar-fill{transform-box:fill-box;transform-origin:left center;animation:radar-grow .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes radar-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){
+.radar-fill{animation:none!important;transform:none!important}
+}
+</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text class="radar-tag" x="38" y="29">GTM + RESEARCH</text>
+<text class="radar-foot" x="616" y="29" text-anchor="end">SNAPSHOT 2026-12-28</text>
+<text class="radar-title" x="24" y="56">Founder's Office Radar</text>
+<text class="radar-desc" x="24" y="78"><tspan x="24" dy="0">Public job board CLI that turns</tspan><tspan x="24" dy="16">open roles into sourced briefs.</tspan></text>
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="#1c2620"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="#cee562"/>
+<text class="radar-proof" x="45" y="118"><tspan x="45" dy="0">2026-12-28 snapshot: Composio 12/18 GTM, Atlys 13/26 GTM,</tspan><tspan x="45" dy="15">Prodigal 0 GTM with 4/9 support or ops.</tspan></text>
+<line x1="24" y1="147" x2="616" y2="147" stroke="#1c2620" stroke-width="1"/>
+<circle cx="27" cy="154" r="3" fill="#cee562"/><text class="radar-micro" x="35" y="158">GTM ROLES</text><circle cx="108" cy="154" r="3" fill="#a8b4c0"/><text class="radar-micro" x="116" y="158">SUPPORT / OPS</text><text class="radar-micro" x="616" y="158" text-anchor="end">SHARE OF ROLES</text><text class="radar-vval" x="24" y="181">Composio</text><rect class="radar-track" x="118" y="172" width="410" height="7" rx="3.5"/><rect class="radar-fill" x="118" y="172" width="273.3" height="7" rx="3.5" fill="#cee562" style="animation-delay:0.25s"/><text class="radar-vval" x="616" y="181" text-anchor="end">12/18 GTM</text><text class="radar-vval" x="24" y="205">Atlys</text><rect class="radar-track" x="118" y="196" width="410" height="7" rx="3.5"/><rect class="radar-fill" x="118" y="196" width="205.0" height="7" rx="3.5" fill="#cee562" style="animation-delay:0.43s"/><text class="radar-vval" x="616" y="205" text-anchor="end">13/26 GTM</text><text class="radar-vval" x="24" y="229">Prodigal</text><rect class="radar-track" x="118" y="220" width="410" height="7" rx="3.5"/><rect class="radar-fill" x="118" y="220" width="182.2" height="7" rx="3.5" fill="#a8b4c0" style="animation-delay:0.61s"/><text class="radar-vval" x="616" y="229" text-anchor="end">4/9 OPS</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="onto-card-title onto-card-desc" data-link="github.com/shahmanager/onto-ci">
+<title id="onto-card-title">OntoCI</title>
+<desc id="onto-card-desc">AI + CONSULTING. OntoCI. Ontology grounded answers on a real 5,006 round Indian startup funding sample. Three-arm LLM eval 21/30 to 24/30 to 27/30. Wrong verified status filters fell 15 to 5 to 0. SAMPLE · LLM EVAL · 30 CASES.</desc>
+<style>
+.onto-tag{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.onto-foot{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.onto-title{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:19px;font-weight:700;fill:#f4f1ea}
+.onto-desc{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:12.5px;fill:#a8b4c0}
+.onto-proof{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;fill:#f4f1ea}
+.onto-vlabel{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.onto-vval{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.onto-micro{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.onto-node{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.onto-hot{fill:#cee562}
+.onto-soft{fill:#a8b4c0}
+
+.onto-track{fill:#1b2620}
+.onto-fill{transform-box:fill-box;transform-origin:left center;animation:onto-grow .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes onto-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){
+.onto-fill{animation:none!important;transform:none!important}
+}
+</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text class="onto-tag" x="38" y="29">AI + CONSULTING</text>
+<text class="onto-foot" x="616" y="29" text-anchor="end">SAMPLE · LLM EVAL · 30 CASES</text>
+<text class="onto-title" x="24" y="56">OntoCI</text>
+<text class="onto-desc" x="24" y="78"><tspan x="24" dy="0">Ontology grounded answers on a real 5,006 round</tspan><tspan x="24" dy="16">Indian startup funding sample.</tspan></text>
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="#1c2620"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="#cee562"/>
+<text class="onto-proof" x="45" y="118"><tspan x="45" dy="0">Three-arm LLM eval 21/30 to 24/30 to 27/30.</tspan><tspan x="45" dy="15">Wrong verified status filters fell 15 to 5 to 0.</tspan></text>
+<line x1="24" y1="147" x2="616" y2="147" stroke="#1c2620" stroke-width="1"/>
+<text class="onto-vlabel" x="24" y="166">SCHEMA ONLY</text><text class="onto-vval" x="616" y="166" text-anchor="end">21/30</text><rect class="onto-track" x="24" y="171" width="592" height="8" rx="4"/><rect class="onto-fill" x="24" y="171" width="414.4" height="8" rx="4" fill="#cee562" fill-opacity="0.45" style="animation-delay:0.25s"/><text class="onto-vlabel" x="24" y="194">DOCS</text><text class="onto-vval" x="616" y="194" text-anchor="end">24/30</text><rect class="onto-track" x="24" y="199" width="592" height="8" rx="4"/><rect class="onto-fill" x="24" y="199" width="473.6" height="8" rx="4" fill="#cee562" fill-opacity="0.72" style="animation-delay:0.43s"/><text class="onto-vlabel" x="24" y="222">ONTOLOGY GROUNDED</text><text class="onto-vval onto-hot" x="616" y="222" text-anchor="end">27/30</text><rect class="onto-track" x="24" y="227" width="592" height="8" rx="4"/><rect class="onto-fill" x="24" y="227" width="532.8" height="8" rx="4" fill="#cee562" fill-opacity="1.00" style="animation-delay:0.61s"/>
+</svg>

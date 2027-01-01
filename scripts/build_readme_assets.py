@@ -519,11 +519,509 @@ def render_stats(snapshot: dict) -> str:
 """
 
 
+# ---------------------------------------------------------------------------
+# Project cards (640 x 260).
+#
+# The PROJECTS table is the single source for card copy. The "link" value is
+# stored scheme-less (host plus path) on purpose: the global asset rule bans
+# absolute http(s) URLs inside SVG markup, while the card contract still needs
+# a data-link destination key. Task 3 writes the full https URL in the README
+# anchor, and the scheme-less value is a substring of that URL.
+# ---------------------------------------------------------------------------
+
+CARD_W = 640
+CARD_H = 260
+
+CARD_BASE_CSS = """
+.@@P@@-tag{font-family:@@MONO@@;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.@@P@@-foot{font-family:@@MONO@@;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.@@P@@-title{font-family:@@DISPLAY@@;font-size:19px;font-weight:700;fill:#f4f1ea}
+.@@P@@-desc{font-family:@@DISPLAY@@;font-size:12.5px;fill:#a8b4c0}
+.@@P@@-proof{font-family:@@MONO@@;font-size:11.5px;fill:#f4f1ea}
+.@@P@@-vlabel{font-family:@@MONO@@;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.@@P@@-vval{font-family:@@MONO@@;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.@@P@@-micro{font-family:@@MONO@@;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.@@P@@-node{font-family:@@MONO@@;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.@@P@@-hot{fill:#cee562}
+.@@P@@-soft{fill:#a8b4c0}
+"""
+
+BARS_CSS = """
+.@@P@@-track{fill:#1b2620}
+.@@P@@-fill{transform-box:fill-box;transform-origin:left center;animation:@@P@@-grow .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes @@P@@-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){
+.@@P@@-fill{animation:none!important;transform:none!important}
+}
+"""
+
+GATE_CSS = """
+.@@P@@-scan{animation:@@P@@-scan 3s ease-in-out .25s infinite alternate}
+@keyframes @@P@@-scan{from{transform:translateY(-17px)}to{transform:translateY(17px)}}
+.@@P@@-pulse{animation:@@P@@-pulse 1.8s ease-in-out infinite}
+@keyframes @@P@@-pulse{0%,100%{opacity:1}50%{opacity:.2}}
+@media (prefers-reduced-motion: reduce){
+.@@P@@-scan,.@@P@@-pulse{animation:none!important}
+}
+"""
+
+SQL_CSS = """
+.@@P@@-type{animation:@@P@@-type 1.8s steps(40,end) .3s both}
+@keyframes @@P@@-type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.@@P@@-row{animation:@@P@@-row .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes @@P@@-row{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+@media (prefers-reduced-motion: reduce){
+.@@P@@-type{animation:none!important;clip-path:none!important}
+.@@P@@-row{animation:none!important;opacity:1!important;transform:none!important}
+}
+"""
+
+FLOW_CSS = """
+.@@P@@-pulse{animation:@@P@@-flow 3.4s linear infinite}
+@keyframes @@P@@-flow{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(468px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.@@P@@-pulse{animation:none!important;opacity:0!important}
+}
+"""
+
+PIPELINE_CSS = """
+.@@P@@-sweep{animation:@@P@@-sweep 3.6s linear infinite}
+@keyframes @@P@@-sweep{0%{transform:translateX(-130px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(640px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.@@P@@-sweep{animation:none!important;opacity:0!important}
+}
+"""
+
+PROJECTS: list[dict] = [
+    {
+        "slug": "onto-ci",
+        "prefix": "onto",
+        "title": "OntoCI",
+        "tag": "AI + CONSULTING",
+        "description": "Ontology grounded answers on a real 5,006 round Indian startup funding sample.",
+        "desc_lines": [
+            "Ontology grounded answers on a real 5,006 round",
+            "Indian startup funding sample.",
+        ],
+        "proof": "Three-arm LLM eval 21/30 to 24/30 to 27/30. Wrong verified status filters fell 15 to 5 to 0.",
+        "proof_lines": [
+            "Three-arm LLM eval 21/30 to 24/30 to 27/30.",
+            "Wrong verified status filters fell 15 to 5 to 0.",
+        ],
+        "footer": "SAMPLE · LLM EVAL · 30 CASES",
+        "link": "github.com/shahmanager/onto-ci",
+        "viz": "bars",
+        "bars": {
+            "mode": "score",
+            "rows": [
+                {"label": "SCHEMA ONLY", "value": 21, "max": 30, "display": "21/30", "opacity": 0.45},
+                {"label": "DOCS", "value": 24, "max": 30, "display": "24/30", "opacity": 0.72},
+                {"label": "ONTOLOGY GROUNDED", "value": 27, "max": 30, "display": "27/30", "opacity": 1.0, "hot": True},
+            ],
+        },
+    },
+    {
+        "slug": "querygate",
+        "prefix": "qg",
+        "title": "QueryGate",
+        "tag": "AI INFRA",
+        "description": "Policy checked read only SQL tools for AI agents over MCP.",
+        "desc_lines": [
+            "Policy checked read only SQL tools",
+            "for AI agents over MCP.",
+        ],
+        "proof": "76/76 eval cases. 0 false allows. 0 false denies. 61 tests.",
+        "proof_lines": [
+            "76/76 eval cases. 0 false allows.",
+            "0 false denies. 61 tests.",
+        ],
+        "footer": "AST GUARDRAIL · JSONL AUDIT",
+        "link": "github.com/shahmanager/querygate",
+        "viz": "gate",
+    },
+    {
+        "slug": "queryscope",
+        "prefix": "qs",
+        "title": "QueryScope",
+        "tag": "AI ENGINEERING",
+        "description": "Natural language to safe read only SQL with zero LLM calls.",
+        "desc_lines": [
+            "Natural language to safe read only SQL",
+            "with zero LLM calls.",
+        ],
+        "proof": "100% on 18 held out cases. 13/13 on a real 9,994 transaction dataset.",
+        "proof_lines": [
+            "100% on 18 held out cases.",
+            "13/13 on a real 9,994 transaction dataset.",
+        ],
+        "footer": "34 TESTS · 5/6 UNSEEN PHRASINGS",
+        "link": "github.com/shahmanager/queryscope",
+        "viz": "sql",
+        "sql": "SELECT merchant, amount FROM transactions LIMIT 3",
+    },
+    {
+        "slug": "carddesk",
+        "prefix": "cd",
+        "title": "CardDesk",
+        "tag": "PRODUCT · LIVE",
+        "description": "Offline first lead capture and booth CRM for live exhibitions.",
+        "desc_lines": [
+            "Offline first lead capture and booth CRM",
+            "for live exhibitions.",
+        ],
+        "proof": "500+ leads at 2 live exhibitions. Live since August 2026.",
+        "proof_lines": [
+            "500+ leads at 2 live exhibitions.",
+            "Live since August 2026.",
+        ],
+        "footer": "OFFLINE CAPTURE · SAME DAY FOLLOW UP",
+        "link": "aryashah.pages.dev/#carddesk",
+        "viz": "flow",
+        "nodes": ["SHOT", "QUEUE", "EXTRACT", "DESK"],
+    },
+    {
+        "slug": "founders-office-radar",
+        "prefix": "radar",
+        "title": "Founder's Office Radar",
+        "tag": "GTM + RESEARCH",
+        "description": "Public job board CLI that turns open roles into sourced briefs.",
+        "desc_lines": [
+            "Public job board CLI that turns",
+            "open roles into sourced briefs.",
+        ],
+        "proof": "2026-12-28 snapshot: Composio 12/18 GTM, Atlys 13/26 GTM, Prodigal 0 GTM with 4/9 support or ops.",
+        "proof_lines": [
+            "2026-12-28 snapshot: Composio 12/18 GTM, Atlys 13/26 GTM,",
+            "Prodigal 0 GTM with 4/9 support or ops.",
+        ],
+        "footer": "SNAPSHOT 2026-12-28",
+        "link": "github.com/shahmanager/founder-office-radar",
+        "viz": "bars",
+        "bars": {
+            "mode": "share",
+            "rows": [
+                {"name": "Composio", "numerator": 12, "denominator": 18, "display": "12/18 GTM", "tone": "gtm"},
+                {"name": "Atlys", "numerator": 13, "denominator": 26, "display": "13/26 GTM", "tone": "gtm"},
+                {"name": "Prodigal", "numerator": 4, "denominator": 9, "display": "4/9 OPS", "tone": "ops"},
+            ],
+        },
+    },
+    {
+        "slug": "gtm-pipeline-kit",
+        "prefix": "gtm",
+        "title": "GTM Pipeline Kit",
+        "tag": "GTM ENGINEERING",
+        "description": "Local first account pipeline with scored outreach kits and funnel metrics.",
+        "desc_lines": [
+            "Local first account pipeline with scored",
+            "outreach kits and funnel metrics.",
+        ],
+        "proof": "30 real accounts. 0 network calls. 10 reused drafts, 20 labelled templates.",
+        "proof_lines": [
+            "30 real accounts. 0 network calls.",
+            "10 reused drafts, 20 labelled templates.",
+        ],
+        "footer": "LOCAL FIRST · NO SENDING",
+        "link": "github.com/shahmanager/gtm-pipeline-kit",
+        "viz": "pipeline",
+        "nodes": ["ACCOUNTS", "SCORE", "DRAFT", "TRACKER"],
+    },
+]
+
+# Four evenly spaced 124 px nodes shared by the flow and pipeline visuals.
+_NODE_XS = [24, 180, 336, 492]
+_NODE_W = 124
+_NODE_Y = 176
+_NODE_H = 56
+_NODE_CY = 204
+_NODE_CENTERS = [x + _NODE_W // 2 for x in _NODE_XS]
+
+
+def _card_css(prefix: str, viz_css: str) -> str:
+    css = CARD_BASE_CSS + viz_css
+    return (
+        css.replace("@@P@@", prefix)
+        .replace("@@MONO@@", MONO_FONT)
+        .replace("@@DISPLAY@@", DISPLAY_FONT)
+    )
+
+
+def _desc_tspans(lines: list[str], x: int, first_y: int, dy: int) -> str:
+    spans = [f'<tspan x="{x}" dy="0">{_esc(lines[0])}</tspan>']
+    for line in lines[1:]:
+        spans.append(f'<tspan x="{x}" dy="{dy}">{_esc(line)}</tspan>')
+    return (
+        f'<text class="@@P@@-desc" x="{x}" y="{first_y}">'
+        + "".join(spans)
+        + "</text>"
+    )
+
+
+def _proof_tspans(lines: list[str]) -> str:
+    spans = [f'<tspan x="45" dy="0">{_esc(lines[0])}</tspan>']
+    for line in lines[1:]:
+        spans.append(f'<tspan x="45" dy="15">{_esc(line)}</tspan>')
+    return (
+        '<text class="@@P@@-proof" x="45" y="118">'
+        + "".join(spans)
+        + "</text>"
+    )
+
+
+def _viz_bars(project: dict) -> tuple[str, str]:
+    prefix = project["prefix"]
+    cfg = project["bars"]
+    mode = cfg.get("mode", "score")
+    body: list[str] = []
+
+    if mode == "score":
+        for index, row in enumerate(cfg["rows"]):
+            baseline = 166 + index * 28
+            bar_y = baseline + 5
+            width = round(592 * row["value"] / row["max"], 1)
+            delay = 0.25 + index * 0.18
+            value_class = f"{prefix}-vval"
+            if row.get("hot"):
+                value_class += f" {prefix}-hot"
+            body.append(
+                f'<text class="{prefix}-vlabel" x="24" y="{baseline}">'
+                f'{_esc(row["label"])}</text>'
+            )
+            body.append(
+                f'<text class="{value_class}" x="616" y="{baseline}" '
+                f'text-anchor="end">{_esc(row["display"])}</text>'
+            )
+            body.append(
+                f'<rect class="{prefix}-track" x="24" y="{bar_y}" '
+                f'width="592" height="8" rx="4"/>'
+            )
+            body.append(
+                f'<rect class="{prefix}-fill" x="24" y="{bar_y}" '
+                f'width="{width}" height="8" rx="4" fill="{LIME}" '
+                f'fill-opacity="{row.get("opacity", 1):.2f}" '
+                f'style="animation-delay:{delay:.2f}s"/>'
+            )
+    else:
+        # Inline company rows: name, normalized share bar, fraction label.
+        body.append(
+            f'<circle cx="27" cy="154" r="3" fill="{LIME}"/>'
+            f'<text class="{prefix}-micro" x="35" y="158">GTM ROLES</text>'
+            f'<circle cx="108" cy="154" r="3" fill="{MUTED}"/>'
+            f'<text class="{prefix}-micro" x="116" y="158">SUPPORT / OPS</text>'
+            f'<text class="{prefix}-micro" x="616" y="158" text-anchor="end">'
+            f'SHARE OF ROLES</text>'
+        )
+        bar_x = 118
+        bar_w = 410
+        for index, row in enumerate(cfg["rows"]):
+            baseline = 181 + index * 24
+            bar_y = baseline - 9
+            fraction = row["numerator"] / row["denominator"]
+            width = round(bar_w * fraction, 1)
+            delay = 0.25 + index * 0.18
+            fill = LIME if row["tone"] == "gtm" else MUTED
+            body.append(
+                f'<text class="{prefix}-vval" x="24" y="{baseline}">'
+                f'{_esc(row["name"])}</text>'
+            )
+            body.append(
+                f'<rect class="{prefix}-track" x="{bar_x}" y="{bar_y}" '
+                f'width="{bar_w}" height="7" rx="3.5"/>'
+            )
+            body.append(
+                f'<rect class="{prefix}-fill" x="{bar_x}" y="{bar_y}" '
+                f'width="{width}" height="7" rx="3.5" fill="{fill}" '
+                f'style="animation-delay:{delay:.2f}s"/>'
+            )
+            body.append(
+                f'<text class="{prefix}-vval" x="616" y="{baseline}" '
+                f'text-anchor="end">{_esc(row["display"])}</text>'
+            )
+
+    return BARS_CSS, "".join(body)
+
+
+def _viz_gate(project: dict) -> tuple[str, str]:
+    p = project["prefix"]
+    body = f"""
+<rect x="24" y="152" width="592" height="86" rx="10" fill="#0a100d" stroke="{HAIRLINE}"/>
+<rect x="36" y="162" width="568" height="30" rx="8" fill="#0f1612" stroke="#1c2620"/>
+<rect x="36" y="198" width="568" height="30" rx="8" fill="#0f1612" stroke="#1c2620"/>
+<g class="{p}-scan">
+  <rect x="40" y="190" width="560" height="10" rx="5" fill="{LIME}" opacity="0.08"/>
+  <rect x="40" y="194" width="560" height="2" rx="1" fill="{LIME}" opacity="0.45"/>
+</g>
+<line x1="50" y1="173" x2="58" y2="181" stroke="#8a978d" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="58" y1="173" x2="50" y2="181" stroke="#8a978d" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M49.5 213.5 L53 217 L59 209.5" fill="none" stroke="{LIME}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="{p}-node" x="70" y="181" style="letter-spacing:1.6px;fill:#9aa79d">BLOCKED</text>
+<text class="{p}-node" x="70" y="217" style="letter-spacing:1.6px">ALLOWED</text>
+<text class="{p}-micro" x="576" y="181" text-anchor="end">BLOCKED QUERY</text>
+<text class="{p}-micro" x="576" y="217" text-anchor="end">READ ONLY QUERY</text>
+<circle cx="588" cy="177" r="3" fill="#33423a"/>
+<circle class="{p}-pulse" cx="588" cy="213" r="3.5" fill="{LIME}"/>
+"""
+    return GATE_CSS, body
+
+
+def _viz_sql(project: dict) -> tuple[str, str]:
+    p = project["prefix"]
+    query = project.get("sql", "SELECT merchant, amount FROM transactions LIMIT 3")
+    row_bars = [
+        [(36, 150, "#26352b"), (198, 96, "#1f2c24"), (500, 88, "#33462f")],
+        [(36, 118, "#26352b"), (166, 130, "#1f2c24"), (520, 68, "#33462f")],
+        [(36, 172, "#26352b"), (220, 70, "#1f2c24"), (486, 102, "#33462f")],
+    ]
+    rows: list[str] = []
+    for index, bars in enumerate(row_bars):
+        row_y = 200 + index * 14
+        delay = 1.9 + index * 0.15
+        inner = "".join(
+            f'<rect x="{x}" y="{row_y + 3.5:.1f}" width="{w}" height="4" rx="2" fill="{color}"/>'
+            for x, w, color in bars
+        )
+        rows.append(
+            f'<g class="{p}-row" style="animation-delay:{delay:.2f}s">'
+            f'<rect x="24" y="{row_y}" width="592" height="11" rx="4" fill="#0e1511" stroke="#16201a" stroke-width="1"/>'
+            f'{inner}</g>'
+        )
+    body = f"""
+<rect x="24" y="152" width="592" height="32" rx="8" fill="#0a0f0c" stroke="{HAIRLINE}"/>
+<text x="38" y="173" font-family="{MONO_FONT}" font-size="12" font-weight="700" fill="{LIME}">&gt;</text>
+<text class="{p}-type" x="52" y="173" font-family="{MONO_FONT}" font-size="11.5" fill="{CREAM}">{_esc(query)}</text>
+<text class="{p}-micro" x="604" y="173" text-anchor="end">READ ONLY</text>
+<text class="{p}-micro" x="24" y="195" style="letter-spacing:1.5px">RESULT SET</text>
+{''.join(rows)}
+"""
+    return SQL_CSS, body
+
+
+def _node_connectors(prefix: str) -> str:
+    pieces: list[str] = []
+    for index in range(3):
+        x1 = _NODE_XS[index] + _NODE_W + 2
+        x2 = _NODE_XS[index + 1] - 2
+        mid = (x1 + x2) / 2
+        pieces.append(
+            f'<line x1="{x1}" y1="{_NODE_CY}" x2="{x2}" y2="{_NODE_CY}" '
+            f'stroke="{TILE_STROKE}" stroke-width="2" stroke-linecap="round"/>'
+        )
+        pieces.append(
+            f'<path d="M{mid - 3:.0f} {_NODE_CY - 4} l5 4 l-5 4" fill="none" '
+            f'stroke="#33423a" stroke-width="1.6" stroke-linecap="round" '
+            f'stroke-linejoin="round"/>'
+        )
+    return "".join(pieces)
+
+
+def _node_boxes(prefix: str, nodes: list[str]) -> str:
+    pieces: list[str] = []
+    for index, (x, label) in enumerate(zip(_NODE_XS, nodes)):
+        hot = index == len(nodes) - 1
+        stroke = "#3d4f30" if hot else TILE_STROKE
+        stroke_width = "1.2" if hot else "1"
+        label_class = f"{prefix}-node" + (f" {prefix}-hot" if hot else "")
+        center = _NODE_CENTERS[index]
+        pieces.append(
+            f'<rect x="{x}" y="{_NODE_Y}" width="{_NODE_W}" height="{_NODE_H}" '
+            f'rx="12" fill="#101813" stroke="{stroke}" stroke-width="{stroke_width}"/>'
+        )
+        pieces.append(
+            f'<text class="{label_class}" x="{center}" y="{_NODE_CY + 4}" '
+            f'text-anchor="middle">{_esc(label)}</text>'
+        )
+    return "".join(pieces)
+
+
+def _viz_flow(project: dict) -> tuple[str, str]:
+    p = project["prefix"]
+    connectors = _node_connectors(p)
+    boxes = _node_boxes(p, project["nodes"])
+    pulse = (
+        f'<circle class="{p}-pulse" cx="{_NODE_CENTERS[0]}" cy="{_NODE_CY}" '
+        f'r="4.5" fill="{LIME}"/>'
+    )
+    body = connectors + pulse + boxes
+    return FLOW_CSS, body
+
+
+def _viz_pipeline(project: dict) -> tuple[str, str]:
+    p = project["prefix"]
+    connectors = _node_connectors(p)
+    boxes = _node_boxes(p, project["nodes"])
+    sweep = f"""
+<defs>
+  <linearGradient id="{p}-sweep-grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="{LIME}" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="{LIME}" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="{LIME}" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g class="{p}-sweep">
+  <rect x="0" y="{_NODE_Y}" width="130" height="{_NODE_H}" rx="12" fill="url(#{p}-sweep-grad)"/>
+</g>
+"""
+    body = connectors + boxes + sweep
+    return PIPELINE_CSS, body
+
+
+_VIZ_RENDERERS = {
+    "bars": _viz_bars,
+    "gate": _viz_gate,
+    "sql": _viz_sql,
+    "flow": _viz_flow,
+    "pipeline": _viz_pipeline,
+}
+
+
+def render_card(project: dict) -> str:
+    prefix = project["prefix"]
+    title = project["title"]
+    tag = project["tag"]
+    footer = project["footer"]
+    link = project["link"]
+    description = project["description"]
+    proof = project["proof"]
+    desc_lines = project.get("desc_lines") or [description]
+    proof_lines = project.get("proof_lines") or [proof]
+
+    viz_css, viz_body = _VIZ_RENDERERS[project["viz"]](project)
+    style = _card_css(prefix, viz_css)
+
+    title_id = f"{prefix}-card-title"
+    desc_id = f"{prefix}-card-desc"
+    accessible = f"{tag}. {title}. {description} {proof} {footer}."
+
+    desc_markup = _desc_tspans(desc_lines, 24, 78, 16).replace("@@P@@", prefix)
+    proof_markup = _proof_tspans(proof_lines).replace("@@P@@", prefix)
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_W}" height="{CARD_H}" viewBox="0 0 {CARD_W} {CARD_H}" role="img" aria-labelledby="{title_id} {desc_id}" data-link="{_esc(link)}">
+<title id="{title_id}">{_esc(title)}</title>
+<desc id="{desc_id}">{_esc(accessible)}</desc>
+<style>{style}</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="{TILE_FILL}" stroke="{TILE_STROKE}" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="{LIME}"/>
+<text class="{prefix}-tag" x="38" y="29">{_esc(tag)}</text>
+<text class="{prefix}-foot" x="616" y="29" text-anchor="end">{_esc(footer)}</text>
+<text class="{prefix}-title" x="24" y="56">{_esc(title)}</text>
+{desc_markup}
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="{HAIRLINE}"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="{LIME}"/>
+{proof_markup}
+<line x1="24" y1="147" x2="616" y2="147" stroke="{HAIRLINE}" stroke-width="1"/>
+{viz_body}
+</svg>
+"""
+
+
 def build_files(snapshot: dict) -> dict[str, str]:
-    return {
+    files: dict[str, str] = {
         "hero.svg": render_hero(),
         "stats.svg": render_stats(snapshot),
     }
+    for project in PROJECTS:
+        files[f"card-{project['slug']}.svg"] = render_card(project)
+    return files
 
 
 def write_assets(files: dict[str, str], assets_dir: Path = ASSETS_DIR) -> None:

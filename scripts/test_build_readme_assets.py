@@ -40,10 +40,6 @@ class StreakTests(unittest.TestCase):
 
 
 class SvgTests(unittest.TestCase):
-    def test_build_files_contains_hero_and_stats(self):
-        files = gen.build_files(SAMPLE_SNAPSHOT)
-        self.assertEqual(set(files), {"hero.svg", "stats.svg"})
-
     def test_all_svgs_are_accessible_well_formed_and_reduced_motion_safe(self):
         for name, svg in gen.build_files(SAMPLE_SNAPSHOT).items():
             with self.subTest(name=name):
@@ -56,6 +52,8 @@ class SvgTests(unittest.TestCase):
                 self.assertNotIn("http://", svg.replace("http://www.w3.org/2000/svg", ""))
                 self.assertNotIn("https://", svg)
                 self.assertNotIn("<script", svg)
+                self.assertNotIn("foreignObject", svg)
+                self.assertNotIn("href=", svg)
 
     def test_stats_use_snapshot_values(self):
         svg = gen.build_files(SAMPLE_SNAPSHOT)["stats.svg"]
@@ -87,6 +85,51 @@ class SvgTests(unittest.TestCase):
             self.assertEqual(gen.check_assets(files, target), ["hero.svg"])
             (target / "stats.svg").unlink()
             self.assertEqual(sorted(gen.check_assets(files, target)), ["hero.svg", "stats.svg"])
+
+
+class CardTests(unittest.TestCase):
+    def test_build_files_contains_hero_stats_and_six_cards(self):
+        files = gen.build_files(SAMPLE_SNAPSHOT)
+        self.assertEqual(len(files), 8)
+        self.assertEqual(
+            {name for name in files if name.startswith("card-")},
+            {
+                "card-onto-ci.svg",
+                "card-querygate.svg",
+                "card-queryscope.svg",
+                "card-carddesk.svg",
+                "card-founders-office-radar.svg",
+                "card-gtm-pipeline-kit.svg",
+            },
+        )
+
+    def test_cards_contain_exact_proof_strings_and_links(self):
+        files = gen.build_files(SAMPLE_SNAPSHOT)
+        expected = {
+            "card-onto-ci.svg": ["21/30", "24/30", "27/30", "15", "SAMPLE"],
+            "card-querygate.svg": ["76/76", "0 false allows", "0 false denies", "61 tests"],
+            "card-queryscope.svg": ["100%", "18 held out", "13/13", "9,994", "5/6"],
+            "card-carddesk.svg": ["500+", "2 live exhibitions", "August 2026"],
+            "card-founders-office-radar.svg": ["Composio", "12/18", "Atlys", "13/26", "Prodigal", "4/9", "2026-12-28"],
+            "card-gtm-pipeline-kit.svg": ["30 real accounts", "0 network calls", "10 reused drafts", "20 labelled templates"],
+        }
+        for name, needles in expected.items():
+            for needle in needles:
+                self.assertIn(needle, files[name], msg=f"{name} missing {needle}")
+
+    def test_no_forbidden_copy_in_any_asset(self):
+        for name, svg in gen.build_files(SAMPLE_SNAPSHOT).items():
+            with self.subTest(name=name):
+                self.assertNotIn("\u2014", svg)
+                self.assertNotIn("\u2013", svg)
+                self.assertNotIn("p95", svg.lower())
+                self.assertNotIn("Open to", svg)
+                self.assertNotIn("4.7 ms", svg)
+
+    def test_every_card_declares_a_link_metadata(self):
+        for project in gen.PROJECTS:
+            svg = gen.render_card(project)
+            self.assertIn(f'data-link="{project["link"]}"', svg)
 
 
 class FetchSafetyTests(unittest.TestCase):

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="cd-card-title cd-card-desc" data-link="aryashah.pages.dev/#carddesk">
+<title id="cd-card-title">CardDesk</title>
+<desc id="cd-card-desc">PRODUCT · LIVE. CardDesk. Offline first lead capture and booth CRM for live exhibitions. 500+ leads at 2 live exhibitions. Live since August 2026. OFFLINE CAPTURE · SAME DAY FOLLOW UP.</desc>
+<style>
+.cd-tag{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.cd-foot{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.cd-title{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:19px;font-weight:700;fill:#f4f1ea}
+.cd-desc{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:12.5px;fill:#a8b4c0}
+.cd-proof{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;fill:#f4f1ea}
+.cd-vlabel{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.cd-vval{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.cd-micro{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.cd-node{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.cd-hot{fill:#cee562}
+.cd-soft{fill:#a8b4c0}
+
+.cd-pulse{animation:cd-flow 3.4s linear infinite}
+@keyframes cd-flow{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(468px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.cd-pulse{animation:none!important;opacity:0!important}
+}
+</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text class="cd-tag" x="38" y="29">PRODUCT · LIVE</text>
+<text class="cd-foot" x="616" y="29" text-anchor="end">OFFLINE CAPTURE · SAME DAY FOLLOW UP</text>
+<text class="cd-title" x="24" y="56">CardDesk</text>
+<text class="cd-desc" x="24" y="78"><tspan x="24" dy="0">Offline first lead capture and booth CRM</tspan><tspan x="24" dy="16">for live exhibitions.</tspan></text>
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="#1c2620"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="#cee562"/>
+<text class="cd-proof" x="45" y="118"><tspan x="45" dy="0">500+ leads at 2 live exhibitions.</tspan><tspan x="45" dy="15">Live since August 2026.</tspan></text>
+<line x1="24" y1="147" x2="616" y2="147" stroke="#1c2620" stroke-width="1"/>
+<line x1="150" y1="204" x2="178" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M161 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="306" y1="204" x2="334" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M317 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="462" y1="204" x2="490" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M473 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle class="cd-pulse" cx="86" cy="204" r="4.5" fill="#cee562"/><rect x="24" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="cd-node" x="86" y="208" text-anchor="middle">SHOT</text><rect x="180" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="cd-node" x="242" y="208" text-anchor="middle">QUEUE</text><rect x="336" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="cd-node" x="398" y="208" text-anchor="middle">EXTRACT</text><rect x="492" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#3d4f30" stroke-width="1.2"/><text class="cd-node cd-hot" x="554" y="208" text-anchor="middle">DESK</text>
+</svg>

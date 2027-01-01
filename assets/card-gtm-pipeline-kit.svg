@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="gtm-card-title gtm-card-desc" data-link="github.com/shahmanager/gtm-pipeline-kit">
+<title id="gtm-card-title">GTM Pipeline Kit</title>
+<desc id="gtm-card-desc">GTM ENGINEERING. GTM Pipeline Kit. Local first account pipeline with scored outreach kits and funnel metrics. 30 real accounts. 0 network calls. 10 reused drafts, 20 labelled templates. LOCAL FIRST · NO SENDING.</desc>
+<style>
+.gtm-tag{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.gtm-foot{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.gtm-title{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:19px;font-weight:700;fill:#f4f1ea}
+.gtm-desc{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:12.5px;fill:#a8b4c0}
+.gtm-proof{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;fill:#f4f1ea}
+.gtm-vlabel{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.gtm-vval{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.gtm-micro{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.gtm-node{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.gtm-hot{fill:#cee562}
+.gtm-soft{fill:#a8b4c0}
+
+.gtm-sweep{animation:gtm-sweep 3.6s linear infinite}
+@keyframes gtm-sweep{0%{transform:translateX(-130px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(640px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.gtm-sweep{animation:none!important;opacity:0!important}
+}
+</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text class="gtm-tag" x="38" y="29">GTM ENGINEERING</text>
+<text class="gtm-foot" x="616" y="29" text-anchor="end">LOCAL FIRST · NO SENDING</text>
+<text class="gtm-title" x="24" y="56">GTM Pipeline Kit</text>
+<text class="gtm-desc" x="24" y="78"><tspan x="24" dy="0">Local first account pipeline with scored</tspan><tspan x="24" dy="16">outreach kits and funnel metrics.</tspan></text>
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="#1c2620"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="#cee562"/>
+<text class="gtm-proof" x="45" y="118"><tspan x="45" dy="0">30 real accounts. 0 network calls.</tspan><tspan x="45" dy="15">10 reused drafts, 20 labelled templates.</tspan></text>
+<line x1="24" y1="147" x2="616" y2="147" stroke="#1c2620" stroke-width="1"/>
+<line x1="150" y1="204" x2="178" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M161 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="306" y1="204" x2="334" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M317 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="462" y1="204" x2="490" y2="204" stroke="#243028" stroke-width="2" stroke-linecap="round"/><path d="M473 200 l5 4 l-5 4" fill="none" stroke="#33423a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="gtm-node" x="86" y="208" text-anchor="middle">ACCOUNTS</text><rect x="180" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="gtm-node" x="242" y="208" text-anchor="middle">SCORE</text><rect x="336" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#243028" stroke-width="1"/><text class="gtm-node" x="398" y="208" text-anchor="middle">DRAFT</text><rect x="492" y="176" width="124" height="56" rx="12" fill="#101813" stroke="#3d4f30" stroke-width="1.2"/><text class="gtm-node gtm-hot" x="554" y="208" text-anchor="middle">TRACKER</text>
+<defs>
+  <linearGradient id="gtm-sweep-grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#cee562" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#cee562" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#cee562" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g class="gtm-sweep">
+  <rect x="0" y="176" width="130" height="56" rx="12" fill="url(#gtm-sweep-grad)"/>
+</g>
+
+</svg>

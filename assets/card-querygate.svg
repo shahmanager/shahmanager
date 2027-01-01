@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="qg-card-title qg-card-desc" data-link="github.com/shahmanager/querygate">
+<title id="qg-card-title">QueryGate</title>
+<desc id="qg-card-desc">AI INFRA. QueryGate. Policy checked read only SQL tools for AI agents over MCP. 76/76 eval cases. 0 false allows. 0 false denies. 61 tests. AST GUARDRAIL · JSONL AUDIT.</desc>
+<style>
+.qg-tag{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.8px;fill:#cee562}
+.qg-foot{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.3px;fill:#6b7a70}
+.qg-title{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:19px;font-weight:700;fill:#f4f1ea}
+.qg-desc{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:12.5px;fill:#a8b4c0}
+.qg-proof{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;fill:#f4f1ea}
+.qg-vlabel{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;font-weight:700;letter-spacing:1.1px;fill:#8b988e}
+.qg-vval{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;fill:#f4f1ea}
+.qg-micro{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;letter-spacing:1.1px;fill:#6b7a70}
+.qg-node{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10.5px;font-weight:700;letter-spacing:1.1px;fill:#f4f1ea}
+.qg-hot{fill:#cee562}
+.qg-soft{fill:#a8b4c0}
+
+.qg-scan{animation:qg-scan 3s ease-in-out .25s infinite alternate}
+@keyframes qg-scan{from{transform:translateY(-17px)}to{transform:translateY(17px)}}
+.qg-pulse{animation:qg-pulse 1.8s ease-in-out infinite}
+@keyframes qg-pulse{0%,100%{opacity:1}50%{opacity:.2}}
+@media (prefers-reduced-motion: reduce){
+.qg-scan,.qg-pulse{animation:none!important}
+}
+</style>
+<rect x="0.5" y="0.5" width="639" height="259" rx="18" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<rect x="24" y="22" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text class="qg-tag" x="38" y="29">AI INFRA</text>
+<text class="qg-foot" x="616" y="29" text-anchor="end">AST GUARDRAIL · JSONL AUDIT</text>
+<text class="qg-title" x="24" y="56">QueryGate</text>
+<text class="qg-desc" x="24" y="78"><tspan x="24" dy="0">Policy checked read only SQL tools</tspan><tspan x="24" dy="16">for AI agents over MCP.</tspan></text>
+<rect x="24" y="102" width="592" height="38" rx="10" fill="#101813" stroke="#1c2620"/>
+<rect x="34" y="110" width="3" height="24" rx="1.5" fill="#cee562"/>
+<text class="qg-proof" x="45" y="118"><tspan x="45" dy="0">76/76 eval cases. 0 false allows.</tspan><tspan x="45" dy="15">0 false denies. 61 tests.</tspan></text>
+<line x1="24" y1="147" x2="616" y2="147" stroke="#1c2620" stroke-width="1"/>
+
+<rect x="24" y="152" width="592" height="86" rx="10" fill="#0a100d" stroke="#1c2620"/>
+<rect x="36" y="162" width="568" height="30" rx="8" fill="#0f1612" stroke="#1c2620"/>
+<rect x="36" y="198" width="568" height="30" rx="8" fill="#0f1612" stroke="#1c2620"/>
+<g class="qg-scan">
+  <rect x="40" y="190" width="560" height="10" rx="5" fill="#cee562" opacity="0.08"/>
+  <rect x="40" y="194" width="560" height="2" rx="1" fill="#cee562" opacity="0.45"/>
+</g>
+<line x1="50" y1="173" x2="58" y2="181" stroke="#8a978d" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="58" y1="173" x2="50" y2="181" stroke="#8a978d" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M49.5 213.5 L53 217 L59 209.5" fill="none" stroke="#cee562" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="qg-node" x="70" y="181" style="letter-spacing:1.6px;fill:#9aa79d">BLOCKED</text>
+<text class="qg-node" x="70" y="217" style="letter-spacing:1.6px">ALLOWED</text>
+<text class="qg-micro" x="576" y="181" text-anchor="end">BLOCKED QUERY</text>
+<text class="qg-micro" x="576" y="217" text-anchor="end">READ ONLY QUERY</text>
+<circle cx="588" cy="177" r="3" fill="#33423a"/>
+<circle class="qg-pulse" cx="588" cy="213" r="3.5" fill="#cee562"/>
+
+</svg>
