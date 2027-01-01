@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="hero-title hero-desc">
+<title id="hero-title">Arya Shah profile banner</title>
+<desc id="hero-desc">Arya Shah. Computer Engineer, NMIMS 2027. Curious by instinct, builder by choice. Dark terminal style banner with a 12 by 12 pixel portrait, low opacity binary rain, a blinking cursor, and staggered name and headline motion.</desc>
+<style>
+.rain-col {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  fill: #a8b4c0;
+  animation-name: fall;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes fall {
+  from { transform: translateY(-34px); }
+  to { transform: translateY(34px); }
+}
+.eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  fill: #cee562;
+}
+.char {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 64px;
+  font-weight: 700;
+  fill: #f4f1ea;
+  animation: rise 0.62s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.rise {
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.headline-one {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  fill: #f4f1ea;
+}
+.headline-two {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  fill: #a8b4c0;
+}
+.meta-line {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  fill: #6b7a70;
+}
+.card-title {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  fill: #6b7a70;
+}
+.card-line {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  fill: #f4f1ea;
+}
+.card-output {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  fill: #a8b4c0;
+}
+.prompt { fill: #cee562; font-weight: 700; }
+.cursor {
+  fill: #cee562;
+  animation: blink 1.05s steps(1, end) infinite;
+}
+@keyframes blink {
+  0%, 45% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rain-col { animation: none !important; transform: none !important; }
+  .char, .rise, .cursor {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+</style>
+<rect x="0" y="0" width="1280" height="360" fill="#080b0a"/>
+<text class="rain-col" x="22" y="0" style="animation-duration:9.00s;animation-delay:0s;opacity:0.08"><tspan x="22" dy="14">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan><tspan x="22" dy="16">0</tspan><tspan x="22" dy="16">1</tspan></text><text class="rain-col" x="93" y="0" style="animation-duration:9.37s;animation-delay:-0.41s;opacity:0.11"><tspan x="93" dy="14">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">1</tspan><tspan x="93" dy="16">0</tspan></text><text class="rain-col" x="164" y="0" style="animation-duration:9.74s;animation-delay:-0.82s;opacity:0.14"><tspan x="164" dy="14">0</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">1</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">0</tspan><tspan x="164" dy="16">1</tspan></text><text class="rain-col" x="235" y="0" style="animation-duration:10.11s;animation-delay:-1.23s;opacity:0.17"><tspan x="235" dy="14">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan><tspan x="235" dy="16">1</tspan></text><text class="rain-col" x="306" y="0" style="animation-duration:10.48s;animation-delay:-1.64s;opacity:0.08"><tspan x="306" dy="14">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">1</tspan><tspan x="306" dy="16">0</tspan><tspan x="306" dy="16">0</tspan></text><text class="rain-col" x="377" y="0" style="animation-duration:10.85s;animation-delay:-2.05s;opacity:0.11"><tspan x="377" dy="14">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">0</tspan><tspan x="377" dy="16">1</tspan><tspan x="377" dy="16">1</tspan></text><text class="rain-col" x="448" y="0" style="animation-duration:11.22s;animation-delay:-2.46s;opacity:0.14"><tspan x="448" dy="14">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan><tspan x="448" dy="16">0</tspan><tspan x="448" dy="16">1</tspan></text><text class="rain-col" x="519" y="0" style="animation-duration:11.59s;animation-delay:-2.87s;opacity:0.17"><tspan x="519" dy="14">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">1</tspan><tspan x="519" dy="16">0</tspan></text><text class="rain-col" x="590" y="0" style="animation-duration:11.96s;animation-delay:-3.28s;opacity:0.08"><tspan x="590" dy="14">0</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">1</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">0</tspan><tspan x="590" dy="16">1</tspan></text><text class="rain-col" x="661" y="0" style="animation-duration:12.33s;animation-delay:-3.69s;opacity:0.11"><tspan x="661" dy="14">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan><tspan x="661" dy="16">1</tspan></text><text class="rain-col" x="732" y="0" style="animation-duration:12.70s;animation-delay:-4.10s;opacity:0.14"><tspan x="732" dy="14">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">1</tspan><tspan x="732" dy="16">0</tspan><tspan x="732" dy="16">0</tspan></text><text class="rain-col" x="803" y="0" style="animation-duration:13.07s;animation-delay:-4.51s;opacity:0.17"><tspan x="803" dy="14">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">0</tspan><tspan x="803" dy="16">1</tspan><tspan x="803" dy="16">1</tspan></text><text class="rain-col" x="874" y="0" style="animation-duration:13.44s;animation-delay:-4.92s;opacity:0.08"><tspan x="874" dy="14">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan><tspan x="874" dy="16">0</tspan><tspan x="874" dy="16">1</tspan></text><text class="rain-col" x="945" y="0" style="animation-duration:13.81s;animation-delay:-5.33s;opacity:0.11"><tspan x="945" dy="14">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">1</tspan><tspan x="945" dy="16">0</tspan></text><text class="rain-col" x="1016" y="0" style="animation-duration:14.18s;animation-delay:-5.74s;opacity:0.14"><tspan x="1016" dy="14">0</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">1</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">0</tspan><tspan x="1016" dy="16">1</tspan></text><text class="rain-col" x="1087" y="0" style="animation-duration:14.55s;animation-delay:-6.15s;opacity:0.17"><tspan x="1087" dy="14">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan><tspan x="1087" dy="16">1</tspan></text><text class="rain-col" x="1158" y="0" style="animation-duration:14.92s;animation-delay:-6.56s;opacity:0.08"><tspan x="1158" dy="14">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">1</tspan><tspan x="1158" dy="16">0</tspan><tspan x="1158" dy="16">0</tspan></text><text class="rain-col" x="1229" y="0" style="animation-duration:15.29s;animation-delay:-6.97s;opacity:0.11"><tspan x="1229" dy="14">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">0</tspan><tspan x="1229" dy="16">1</tspan><tspan x="1229" dy="16">1</tspan></text>
+<rect x="16" y="16" width="1248" height="328" rx="20" fill="none" stroke="#152019" stroke-width="1"/>
+<rect x="40" y="78" width="200" height="200" rx="16" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+<svg x="44" y="82" width="192" height="192" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="6" height="1" fill="#171716"/><rect x="1" y="1" width="10" height="1" fill="#171716"/><rect x="1" y="2" width="2" height="5" fill="#171716"/><rect x="9" y="2" width="2" height="5" fill="#171716"/><rect x="3" y="1" width="6" height="8" fill="#f2c99a"/><rect x="2" y="2" width="1" height="6" fill="#171716"/><rect x="9" y="2" width="1" height="6" fill="#171716"/><rect x="2" y="4" width="3" height="2" fill="#171716"/><rect x="7" y="4" width="3" height="2" fill="#171716"/><rect x="5" y="4" width="2" height="1" fill="#171716"/><rect x="3" y="5" width="1" height="1" fill="#f2c99a"/><rect x="8" y="5" width="1" height="1" fill="#f2c99a"/><rect x="4" y="7" width="4" height="1" fill="#171716"/><rect x="4" y="8" width="4" height="1" fill="#f2c99a"/><rect x="1" y="9" width="10" height="3" fill="#171716"/><rect x="4" y="9" width="4" height="1" fill="#f2c99a"/><rect x="10" y="1" width="1" height="1" fill="#cee562"/></svg>
+<text x="140" y="302" text-anchor="middle" class="meta-line" style="letter-spacing:2.4px">12 x 12 PIXEL AVATAR</text>
+<rect x="300" y="82" width="4" height="16" rx="2" fill="#cee562"/>
+<text x="314" y="95" class="eyebrow rise" style="animation-delay:0.10s">MUMBAI &#183; BUILDER</text>
+<text class="char" x="312" y="168" style="animation-delay:0.25s">A</text><text class="char" x="352" y="168" style="animation-delay:0.31s">r</text><text class="char" x="392" y="168" style="animation-delay:0.37s">y</text><text class="char" x="432" y="168" style="animation-delay:0.43s">a</text><text class="char" x="472" y="168" style="animation-delay:0.49s"></text><text class="char" x="512" y="168" style="animation-delay:0.55s">S</text><text class="char" x="552" y="168" style="animation-delay:0.61s">h</text><text class="char" x="592" y="168" style="animation-delay:0.67s">a</text><text class="char" x="632" y="168" style="animation-delay:0.73s">h</text>
+<rect class="cursor" x="680" y="120" width="26" height="50" rx="3"/>
+<text x="312" y="224" class="headline-one rise" style="animation-delay:0.55s">Computer Engineer, NMIMS 2027.</text>
+<text x="312" y="262" class="headline-two rise" style="animation-delay:0.70s">Curious by instinct, builder by choice.</text>
+<rect x="312" y="288" width="548" height="1" fill="#1c2620"/>
+<rect x="312" y="313" width="7" height="7" rx="1.5" fill="#cee562"/>
+<text x="328" y="321" class="meta-line rise" style="animation-delay:0.85s">PYTHON &#183; TYPESCRIPT &#183; SQL &#183; AI AGENTS &#183; EMBEDDED</text>
+<g class="rise" style="animation-delay:0.45s">
+  <rect x="908" y="108" width="320" height="150" rx="12" fill="#0d1310" stroke="#243028" stroke-width="1"/>
+  <circle cx="930" cy="129" r="4" fill="#3a4a40"/>
+  <circle cx="945" cy="129" r="4" fill="#3a4a40"/>
+  <circle cx="960" cy="129" r="4" fill="#cee562"/>
+  <text x="976" y="133" class="card-title">shahmanager / arya</text>
+  <rect x="924" y="144" width="288" height="1" fill="#1c2620"/>
+  <text x="928" y="168" class="card-line"><tspan class="prompt">$</tspan><tspan dx="8">whoami</tspan></text>
+  <text x="946" y="190" class="card-output">arya shah</text>
+  <text x="928" y="214" class="card-line"><tspan class="prompt">$</tspan><tspan dx="8">focus</tspan></text>
+  <text x="946" y="236" class="card-output">systems &#183; ai &#183; hardware</text>
+</g>
+</svg>
