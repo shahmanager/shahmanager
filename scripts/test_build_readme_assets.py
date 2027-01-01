@@ -282,5 +282,36 @@ class FetchSafetyTests(unittest.TestCase):
             self.assertNotIn(b"bad-token", snapshot_path.read_bytes())
 
 
+class ReadmeTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.readme = (gen.ROOT / "README.md").read_text(encoding="utf-8")
+
+    def test_readme_embeds_all_generated_assets(self):
+        expected = ["assets/hero.svg", "assets/stats.svg"] + [
+            f"assets/card-{p['slug']}.svg" for p in gen.PROJECTS
+        ]
+        for ref in expected:
+            self.assertIn(ref, self.readme)
+            self.assertTrue((gen.ROOT / ref).is_file(), msg=f"missing {ref}")
+
+    def test_readme_keeps_approved_headline_and_contact(self):
+        self.assertIn("Arya Shah", self.readme)
+        self.assertIn("Computer Engineer, NMIMS 2027. Curious by instinct, builder by choice.", self.readme)
+        self.assertIn("https://aryashah.pages.dev", self.readme)
+
+    def test_readme_removed_forbidden_copy(self):
+        for bad in ("Open to", "p95", "4.7 ms", "\u2014", "\u2013", "Available immediately"):
+            self.assertNotIn(bad, self.readme, msg=f"found forbidden copy: {bad}")
+
+    def test_readme_links_six_cards(self):
+        for project in gen.PROJECTS:
+            self.assertIn(project["link"], self.readme)
+
+    def test_readme_has_required_sections(self):
+        for heading in ("## Selected work", "## More work", "## Open source", "## Stack", "## Notes"):
+            self.assertIn(heading, self.readme)
+
+
 if __name__ == "__main__":
     unittest.main()
